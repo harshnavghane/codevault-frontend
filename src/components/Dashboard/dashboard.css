@@ -1,0 +1,213 @@
+/* #dashboard {
+    display: flex;
+    width: 1080px;
+    justify-content: space-between;
+} */
+
+
+/* General dashboard styling */
+
+#dashboard {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    background-color: #0d1117;
+    /* Dark GitHub-like background for CodeVault */
+    color: #c9d1d9;
+    /* Light text color for contrast */
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Sidebar styling */
+
+#dashboard aside {
+    flex: 1;
+    background-color: #161b22;
+    padding: 15px;
+    border-radius: 8px;
+    height: fit-content;
+}
+
+#dashboard aside h3 {
+    margin-bottom: 10px;
+    color: #58a6ff;
+    /* Highlight heading in blue */
+}
+
+
+/* Suggested repositories or events */
+
+#dashboard aside div {
+    background-color: #21262d;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+#dashboard aside div h4 {
+    margin: 0;
+    color: #f0f6fc;
+}
+
+#dashboard aside div p {
+    margin: 0;
+    color: #8b949e;
+    font-size: 0.9rem;
+}
+
+
+/* Main content styling */
+
+#dashboard main {
+    flex: 2;
+    background-color: #161b22;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+#dashboard main h2 {
+    color: #58a6ff;
+}
+
+
+/* Search bar styling */
+
+#search input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #30363d;
+    background-color: #0d1117;
+    color: #c9d1d9;
+    margin-bottom: 15px;
+}
+
+#search input::placeholder {
+    color: #8b949e;
+}
+
+
+/* Repository cards */
+
+#dashboard main div {
+    background-color: #21262d;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+#dashboard main div h4 {
+    margin: 0;
+    color: #f0f6fc;
+}
+
+#dashboard main div p {
+    margin: 0;
+    color: #8b949e;
+    font-size: 0.9rem;
+}
+
+
+/* Events list */
+
+#dashboard ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+#dashboard li p {
+    margin: 5px 0;
+    color: #8b949e;
+}
+
+
+/* Responsive adjustments */
+
+@media (max-width: 900px) {
+    #dashboard {
+        flex-direction: column;
+    }
+}
+
+
+/* Make search container relative for dropdown positioning */
+
+#search {
+    position: relative;
+}
+
+
+/* 🔽 Search dropdown styling */
+
+.search-dropdown {
+    position: absolute;
+    top: 45px;
+    left: 0;
+    width: 100%;
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    max-height: 220px;
+    overflow-y: auto;
+    z-index: 1000;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+
+/* Each search item */
+
+.search-item {
+    padding: 10px;
+    cursor: pointer;
+    border-bottom: 1px solid #30363d;
+    transition: background 0.2s ease;
+}
+
+
+/* Remove border for last item */
+
+.search-item:last-child {
+    border-bottom: none;
+}
+
+
+/* Hover effect */
+
+.search-item:hover {
+    background-color: #21262d;
+}
+
+
+/* Repo name */
+
+.search-item strong {
+    color: #58a6ff;
+}
+
+
+/* Repo description */
+
+.search-item p {
+    color: #8b949e;
+    font-size: 0.85rem;
+}
+
+body {
+    background: linear-gradient(-45deg, #0d1117, #1f2937, #111827, #0f172a);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
